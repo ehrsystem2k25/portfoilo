@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhuvaneshwaran K | Portfolio</title>
+    <style>
+        /* Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #0d1117;
+            color: #fff;
+            scroll-behavior: smooth;
+        }
+
+        /* Header / Navbar */
+        header {
+            background: rgba(13, 17, 23, 0.95);
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 600;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background: #ff9800;
+            left: 0;
+            bottom: -5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        #home {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            min-height: 65vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        #home img {
+            max-width: 250px;
+            border-radius: 15px;
+            margin-top: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        #home img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+        }
+
+        #about {
+            background-color: #161b22;
+            min-height: 65vh;
+        }
+
+        /* Bigger font for About page */
+        #about h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        #about p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 10px auto;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff9800, #ffb74d);
+            color: white;
+            padding: 12px 25px;
+            margin-top: 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 152, 0, 0.6);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0d1117;
+            border-top: 1px solid #222;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav a {
+                display: inline-block;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Bhuvaneshwaran K</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Hello! I’m a passionate developer who loves creating beautiful websites.</p>
+    <img src="bhuvaneshwaran.jpg" alt="Bhuvaneshwaran K">
+    <br>
+    <a href="#about" class="btn">Learn More About Me</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hi! I’m <strong>Bhuvaneshwaran K</strong>, a 2<sup>nd</sup> year 
+    <strong>Cyber Security</strong> student at 
+    <strong>Shree Venkateshwara Hi-Tech Engineering College</strong>.</p>
+    <p>I’m passionate about web development, ethical hacking, and security analysis.  
+    I have experience in HTML, CSS, JavaScript, and enjoy working on secure and user-friendly websites.</p>
+    <p>When I’m not studying or coding, I enjoy learning about new cybersecurity trends, 
+    exploring tech blogs, and participating in online coding challenges.</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Bhuvaneshwaran K | All Rights Reserved</p>
+</footer>
+
+<script>
+    // Simple JS for console greeting
+    window.onload = function() {
+        console.log("Welcome to my portfolio!");
+    }
+</script>
+
+</body>
+</html>
